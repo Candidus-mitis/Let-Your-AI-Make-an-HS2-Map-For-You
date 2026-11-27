@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="HS2 Map Mod Pipeline Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer rounded square with ~10% transparent margin -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#bgGrad)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="4"/>
+
+  <!-- Isometric 3D architectural room / map cube -->
+  <polygon points="128,58 188,92 128,126 68,92" fill="url(#topFace)"/>
+  <polygon points="68,92 128,126 128,194 68,160" fill="url(#leftFace)"/>
+  <polygon points="188,92 128,126 128,194 188,160" fill="url(#rightFace)"/>
+
+  <!-- Subtle architectural grid lines on top face -->
+  <line x1="98" y1="75" x2="158" y2="109" stroke="#E0F2FE" stroke-opacity="0.45" stroke-width="2.5"/>
+  <line x1="158" y1="75" x2="98" y2="109" stroke="#E0F2FE" stroke-opacity="0.45" stroke-width="2.5"/>
+
+  <!-- Archway / doorway cutout on left face -->
+  <path d="M88,171 L88,136 C88,126 108,137 108,147 L108,182 Z" fill="#0F172A" fill-opacity="0.7"/>
+
+  <!-- Zipmod package badge / forward arrow accent on right face -->
+  <circle cx="176" cy="172" r="24" fill="url(#accentGrad)" stroke="#0F172A" stroke-width="5"/>
+  <path d="M167,172 L183,172 M177,165 L184,172 L177,179" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

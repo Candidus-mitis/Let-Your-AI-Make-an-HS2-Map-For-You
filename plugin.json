@@ -1,0 +1,21 @@
+{
+  "name": "hs2-map-mod-pipeline",
+  "displayName": "HS2 Map Mod Pipeline",
+  "description": "End-to-end AI agent skill and automated pipeline converting 3D scenes (.blend, .fbx, .obj) into verified Honey Select 2 Sideloader .zipmod maps and StudioNEOV2 items (Unity 2018.4.11f1) without installing Unity Editor.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Candidus-mitis",
+    "url": "https://github.com/Candidus-mitis"
+  },
+  "homepage": "https://github.com/Candidus-mitis/Let-Your-AI-Make-an-HS2-Map-For-You",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Candidus-mitis/Let-Your-AI-Make-an-HS2-Map-For-You"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Convert this .blend scene into a Honey Select 2 .zipmod map",
+    "Export my 3D environment as an HS2 Main Game map, Studio map, and Studio item",
+    "Verify an HS2 .zipmod for pure ZIP Store headers and Unity 2018.4.11f1 integrity"
+  ]
+}
